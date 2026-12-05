@@ -9,8 +9,8 @@ This repository contains a trading agent that leverages deep-Q learning (RL) and
 
 #### Clone the repository:
 ```bash
-git clone https://github.com/mattjhawken/DeepTradeTransformer.git
-cd DeepTradeTransformer
+git clone https://github.com/mattjhawken/deep-rl-trading.git
+cd deep-rl-trading
 ```
 
 #### Set up a virtual environment (optional but recommended):
